@@ -25,6 +25,12 @@ jobs:
         run: python -m pip install -r requirements-dev.txt
       - name: Run local checks
         run: python -m scripts.check_project --node --integration --output output/ci-checks
+      - name: Show unit-test failures
+        if: failure()
+        run: |
+          if [ -f output/ci-checks/unit.txt ]; then
+            tail -n 120 output/ci-checks/unit.txt
+          fi
       - name: Show structured result
         if: always()
         run: |
