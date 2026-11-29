@@ -1,2 +1,3 @@
 -r requirements.txt
+-r requirements-detector.txt
 ruff==0.14.6

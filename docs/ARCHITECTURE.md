@@ -692,6 +692,10 @@ checks. See VALIDATION_PREPARATION_RUNBOOK.md for scope, tests and prerequisites
 
 ## Local research artifacts
 
+The development requirements include the pinned CPU inference dependencies
+because the scene tests import NumPy and ONNX Runtime. These tests use synthetic
+inputs and run without model downloads.
+
 The fixture workflow runs from the checkout. Local scene-preview verification
 reports and the sealed infant-care manifest stay in ignored files under
 `results/`. The preview verifies the manifest before startup and rejects reserved
