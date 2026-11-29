@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="547" viewBox="0 0 720 547" role="img" aria-labelledby="title description">
+  <title id="title">Private image pilot workflow</title>
+  <desc id="description">Airlock validates and normalizes the uploaded image, stores it privately, and queues an exposure scan. Completed scans go to an assigned reviewer, who can approve or reject the image. Approved pilot images remain private. Failed or timed-out scans stay on hold.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#8ca2bc"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; text-anchor: middle; }
+      .main { fill: #f0f6ff; font-size: 19px; font-weight: 600; }
+      .detail { fill: #c7d6e7; font-size: 16px; }
+      .box { fill: #19283b; stroke: #42566e; }
+      .edge { fill: none; stroke: #8ca2bc; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="720" height="547" rx="16" fill="#101a28"/>
+
+  <g class="edge">
+    <path d="M360 70V89"/>
+    <path d="M360 140V159"/>
+    <path d="M360 210V229"/>
+    <path d="M360 280V293H226V310"/>
+    <path d="M360 293H567V310"/>
+    <path d="M226 378V401"/>
+    <path d="M226 451V464H124V480"/>
+    <path d="M226 464H331V480"/>
+  </g>
+
+  <g class="box">
+    <rect x="184" y="20" width="352" height="50" rx="9"/>
+    <rect x="184" y="90" width="352" height="50" rx="9"/>
+    <rect x="184" y="160" width="352" height="50" rx="9"/>
+    <rect x="184" y="230" width="352" height="50" rx="9"/>
+    <rect x="59" y="402" width="334" height="49" rx="9"/>
+  </g>
+  <g class="main">
+    <text x="360" y="52">Author uploads a JPEG or PNG</text>
+    <text x="360" y="122">Validate and normalize the image</text>
+    <text x="360" y="192">Store privately and queue a scan</text>
+    <text x="360" y="262">Worker runs the exposure scan</text>
+    <text x="226" y="433">Assigned reviewer checks evidence</text>
+  </g>
+
+  <g fill="#30293b" stroke="#b698ca">
+    <rect x="72" y="311" width="308" height="67" rx="9"/>
+    <rect x="442" y="311" width="250" height="67" rx="9"/>
+  </g>
+  <text class="main" x="226" y="338">Scan completed</text>
+  <text class="detail" x="226" y="362">HOLD · Send to review</text>
+  <text class="main" x="567" y="338">Scan fails or times out</text>
+  <text class="detail" x="567" y="362">HOLD · Keep private</text>
+
+  <rect x="26" y="481" width="196" height="52" rx="9" fill="#15362f" stroke="#58c5a1"/>
+  <rect x="233" y="481" width="196" height="52" rx="9" fill="#3a2333" stroke="#e38ba4"/>
+  <text class="main" x="124" y="502">APPROVE</text>
+  <text class="detail" x="124" y="522">Image stays private</text>
+  <text class="main" x="331" y="502">REJECT</text>
+  <text class="detail" x="331" y="522">Record the reason</text>
+</svg>

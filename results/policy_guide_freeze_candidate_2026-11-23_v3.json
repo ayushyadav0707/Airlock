@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-23",
+  "timezone": "Asia/Calcutta",
+  "base_commit": "1c7e4b37128a1538082ea886604ba811377195c0",
+  "working_tree": "local uncommitted preparation",
+  "policy_version": "0.2",
+  "model_version": "not_used",
+  "dataset_version": "none_admitted",
+  "seed": null,
+  "config_sha256": "c49dd9b3a0ede98d9fbedffc3742c84665bf1f7ab69b1f78eb77d1a84f561d1e",
+  "ml_result_state": "Untested",
+  "ml_wording": "No suitable confirmatory evaluation was run.",
+  "status": "PREPARATION_ONLY_NOT_FROZEN",
+  "instructions": [
+    {
+      "path": "docs/CONTENT_POLICY.md",
+      "bytes": 8409,
+      "sha256": "adb95be951df966657c2f79d845059a38090ff2e968aedc6132cadd073bf4976",
+      "git_blob_oid_candidate_sha1": "e7a10c993824605fcc0508a234c00a1c6abed90d",
+      "canonical_commit": null
+    },
+    {
+      "path": "docs/LABELING_GUIDE.md",
+      "bytes": 21654,
+      "sha256": "25392caeb4eb0e355e3d576dddae517e04180444a29695c562805243c61ad682",
+      "git_blob_oid_candidate_sha1": "858fe63881b6fa981c06db986ba635cde736f69d",
+      "canonical_commit": null
+    }
+  ],
+  "accepted_policy_rules_sha256": "22e7466ac71470ae770f476c87f6a1cdd968ab14bc0f225aedc15c352ef88dbe",
+  "policy_acceptance_record": "results/solo_free_validation_start_2026-11-22.json",
+  "policy_reacceptance_needed": false,
+  "guide_process_confirmed": false,
+  "policy_understanding_demonstrated": false,
+  "policy_check": "docs/SOLO_POLICY_CHECK.md",
+  "labeler": "owner-solo",
+  "adjudicator": "owner-solo",
+  "git_tag": null,
+  "annotation_authorized": false,
+  "unmet_pre_label_requirements": [
+    "finalize applicable policy/design choices and source/item admission",
+    "implement/demonstrate disjoint fixture rehearsal and blind custody setup",
+    "commit final canonical instructions and record actual byte/blob identities",
+    "owner answers exercise and confirms exact demonstrated committed process",
+    "verify confirmed bytes/blobs and record policy/guide freeze provenance before annotation"
+  ],
+  "note": "Updated instruction bytes; old preparation record preserved. No Git freeze or actual human confirmation.",
+  "revision": 3,
+  "supersedes_preparation_record": "results/policy_guide_freeze_candidate_2026-11-23_v2.json",
+  "seal_custody_status": "specified_not_implemented_or_demonstrated",
+  "review_disposition": "results/policy_guide_revision2_disposition_2026-11-23.md",
+  "ordered_pending_milestones": [
+    "finalize applicable policy/design choices and source/item admission",
+    "implement/demonstrate disjoint fixture rehearsal and blind custody setup",
+    "commit final canonical instructions and record actual byte/blob identities",
+    "owner answers exercise and confirms exact demonstrated committed process",
+    "verify confirmed bytes/blobs and record policy/guide freeze provenance before annotation"
+  ]
+}

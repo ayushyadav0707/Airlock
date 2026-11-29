@@ -1,0 +1,9 @@
+schema_version: 1
+minimum_region_gap: 0.004
+minimum_subject_gap: 0.0
+review:
+  minimum_wide_gap: 0.009
+  minimum_regions: 6
+breastfeeding:
+  minimum_wide_gap: 0.017
+  minimum_regions: 7

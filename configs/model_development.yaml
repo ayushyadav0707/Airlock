@@ -1,0 +1,14 @@
+# Engineering settings for offline development; no owner operating targets.
+schema_version: 1
+features: [nudenet_explicit, openai_sexual, falconsai_nsfw]
+optimizer:
+  iterations: 400
+  learning_rate: 0.1
+  l2: 0.01
+calibration: isotonic_pava
+thresholds:
+  grid_intervals: 20
+  bootstrap_replicates: 300
+  min_dependence_clusters: 30
+seed: 42
+max_rows_per_split: 5000

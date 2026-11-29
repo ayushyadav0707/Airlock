@@ -1,0 +1,38 @@
+schema_version: 1
+minimum_object_gap: 0.035
+minimum_feeding_wide_gap: 0.008
+minimum_feeding_crop_gap: 0.015
+descriptions:
+  glass_vessel:
+    - A clear glass antique nursing bottle displayed on a black studio background, with specular reflections, a small filling opening and a slender neck.
+    - An old transparent flattened glass flask with a neck or tube, photographed alone with reflected edges.
+    - A clear glass antique feeding bottle standing beside a paper carton, with a visible threaded glass mouth and hollow body.
+    - A catalog photograph of a hollow glass bottle, its transparent walls and open neck visible against a dark backdrop.
+  ceramic_vessel:
+    - A museum photograph of an isolated hollow pottery feeding vessel with an open neck and a thin pouring spout.
+    - An ancient decorated ceramic jug or baby feeder with a loop handle, a rim and side spout on display among other objects.
+    - An archaeological clay bottle with an open neck and a narrow nozzle on a museum shelf.
+  feeding:
+    - Nurses in a busy hospital nursery hold feeding bottles to the mouths of newborn infants.
+    - A baby receiving milk directly from a held bottle, its teat touching the infant's lips.
+    - A caregiver bottle-feeding a newborn, with a tilted bottle clearly visible at the baby's mouth in the foreground.
+    - An archival black-and-white photograph of nurses seated and giving milk bottles to infants resting across their laps.
+  skin_to_skin:
+    - A newborn is held upright against the bare upper chest of a caregiver for skin-to-skin care.
+    - A caregiver has an infant asleep vertically inside a wrap against the skin of their chest.
+  holding:
+    - A person cradles a newborn with its mouth exposed and looking up at the adult.
+    - A photograph of a clothed infant resting on a caregiver's lap, with its face turned away.
+  breastfeeding:
+    - An adult breastfeeds an infant close against the breast, with the baby's mouth at the breast.
+    - A drawing or photograph of a mother nursing at the breast.
+  sculpture:
+    - A human or animal figure carved in stone or cast from metal, or a figurative relief.
+    - A museum photograph of a solid statue with a modeled body, head or face.
+  clothing:
+    - A garment made of cloth, such as underwear, shorts or a swimsuit, displayed by itself or worn by a person.
+    - Folded underwear or swimwear on a table, showing fabric and elastic seams.
+  artwork:
+    - A flat picture, painting or engraving printed or drawn on paper or painted on a panel.
+  unrelated:
+    - A photograph or picture of unrelated objects, rooms, scenery or people.

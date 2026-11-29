@@ -1,0 +1,7 @@
+# Implementation/resource limits only; no owner risk values or study authorization.
+schema_version: 1
+max_metadata_bytes: 16777216
+max_rows: 100000
+max_bootstrap_replicates: 10000
+max_ledger_bytes: 4194304
+max_analysis_work_units: 100000000

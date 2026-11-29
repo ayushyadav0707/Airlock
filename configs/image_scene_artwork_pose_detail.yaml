@@ -1,0 +1,9 @@
+schema_version: 1
+fit:
+  learning_rate: 2.0
+  iterations: 500
+  l2: 0.002
+detail_weight: 2.0
+minimum_artwork_gap: 0.01
+minimum_subject_gap: 0.007
+minimum_logit_gap: 0.12

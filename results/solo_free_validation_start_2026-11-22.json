@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-22",
+  "timezone": "Asia/Calcutta",
+  "accepted_policy": {
+    "path": "docs/CONTENT_POLICY.md",
+    "version": "0.2",
+    "accepted_source_sha256": "24d1911ae2b4431594300d0cdcebb3a669ff41b52cfe600b09f74d3bbc6a1ba7",
+    "content_rules_accepted": true,
+    "git_policy_guide_freeze_complete": false,
+    "annotation_authorized": false,
+    "rules_section_sha256": "22e7466ac71470ae770f476c87f6a1cdd968ab14bc0f225aedc15c352ef88dbe",
+    "current_metadata_updated_sha256": "adb95be951df966657c2f79d845059a38090ff2e968aedc6132cadd073bf4976"
+  },
+  "resources": {
+    "solo": true,
+    "existing_dataset": false,
+    "free_only": true,
+    "daily_volume": null,
+    "daily_review_capacity": null
+  },
+  "human_role_plan": {
+    "labeler_id": "owner-solo",
+    "pass1_actor": "owner-solo",
+    "pass2_actor": "owner-solo",
+    "adjudicator_id": "owner-solo",
+    "minimum_pass_gap_days": 14,
+    "independent_second_person_available": false,
+    "limitation": "solo repeated passes and solo adjudication are not independent-person ground truth; no scores until both passes and adjudication sealed"
+  },
+  "proposed_starting_scope": {
+    "stage": "development diagnostic only; no operating threshold or confirmatory claim",
+    "target_maximum_images": 30,
+    "planned_subject_groups": [
+      "nonsexual landscapes/nature",
+      "nonsexual flowers/still life",
+      "nonsexual objects/decorative works"
+    ],
+    "optional_maximum_items_per_short_session": 5,
+    "session_quota_is_assumed_daily_capacity": false,
+    "source_candidate": "individually reviewed Met Open Access items; no collection-wide safety admission",
+    "source_and_creator_dependencies": "recorded before split; one-source diagnostic does not establish held-source generalization",
+    "no_human_labels_or_model_scores_collected": true
+  },
+  "planned_metadata_research": {
+    "official_search_endpoint": "https://collectionapi.metmuseum.org/public/collection/v1.1/search",
+    "query_terms": [
+      "landscape",
+      "still life",
+      "flowers"
+    ],
+    "limit_per_query": 10,
+    "maximum_object_metadata_requests": 30,
+    "metadata_only": true,
+    "follow_image_urls": false,
+    "fallback_is_not_image_scraping": true
+  },
+  "still_unknown": [
+    "true population/prevalence or standardized reference mix",
+    "approved positive benchmark",
+    "policy/guide Git freeze and custody",
+    "risk and useful-coverage values",
+    "per-stratum evidence minimums and unresolved cap",
+    "valid clustered rare-event interval and operating validator"
+  ],
+  "runtime": "HOLD-only; automatic rejection disabled; both thresholds null",
+  "ml_result_state": "Untested",
+  "ml_wording": "No suitable confirmatory evaluation was run.",
+  "base_commit": "1c7e4b37128a1538082ea886604ba811377195c0",
+  "working_tree": "local and uncommitted",
+  "input_sha256": {
+    "docs/PRD.md": "c41c582412bc910d5c0b7eb11077f7d1cf94881dfa9e095f92ed90e3cc37c14a",
+    "docs/CONTENT_POLICY.md": "24d1911ae2b4431594300d0cdcebb3a669ff41b52cfe600b09f74d3bbc6a1ba7",
+    "docs/LABELING_GUIDE.md": "3eb1ac8a81b98c5a2b7e9a0b8fbf2b1a00722e2bf43ea8d872180f9dba804d06",
+    "docs/LOCAL_DETECTOR_VALIDATION_PLAN.md": "438dbd7eb678af6031b520f15bab914f0ceb877a2c8814347a7b414f8c4ad238",
+    "docs/EVALUATION_PLAN.md": "1612fc0a0a1bcf0bf25fc28198ca62718acce015514796a09c5c4e75da6d8f5a",
+    "docs/DECISIONS.md": "1c632fc9c568f6695fcef9c28d5445159b08287ad20a75872923aa1403c567af",
+    "results/datasets.md": "609bd7bfd8d5df98d79b496bccd822940611eeebec7a4eb04664f2339231fd39",
+    "configs/evidence_gates.yaml": "0944a2ffde011e7dfd3ca1e8e32353e9d1e80bf5e240cb55af899eebc9ae00f9",
+    "configs/local_detector.yaml": "c49dd9b3a0ede98d9fbedffc3742c84665bf1f7ab69b1f78eb77d1a84f561d1e"
+  }
+}

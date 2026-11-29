@@ -1,0 +1,16 @@
+# Score-only integration; does not authorize decisions or enable runtime serving.
+schema_version: 1
+enabled: false
+routing: hold_all
+model_sha256: null
+system: airlock_core
+features: [nudenet_explicit, openai_sexual]
+aggregation:
+  method: max
+  top_k: 3
+limits:
+  max_frames: 8
+  max_frame_bytes: 4194304
+  max_total_bytes: 16777216
+  per_detector_seconds: 10
+  total_seconds: 30

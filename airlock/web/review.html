@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-mode="{{MODE}}" data-image-pilot="{{IMAGE_PILOT}}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Airlock reviewer</title><link rel="stylesheet" href="/review.css"><script src="/review.js" defer></script></head>
+<body><main><header><p id="deployment-label">LOCAL FIXTURE WORKFLOW</p><h1 id="review-title">Review held submissions and appeals</h1><p><span id="review-mode-description">Simulated detector results. No ML benefit claim. Appeals preserve the original rejection; a prior human rejecting reviewer cannot decide that appeal.</span></p></header>
+<section><label id="credential-label">Reviewer credential <input id="credential" type="password" autocomplete="off"></label><button id="login">Start session</button><button id="demo-login" hidden>Start demo review</button><button id="logout">Log out</button><p id="message" role="status"></p></section>
+<section id="queue"><h2 id="queue-title">Available tasks</h2><button id="refresh">Refresh queue</button><button id="more">Next page</button><ul id="tasks"></ul><p id="expires"></p><button id="release" hidden>Skip and release</button></section>
+<section id="inspection" hidden><h2 id="inspection-title">Decision inspector</h2><p id="preview-description">Preview is blurred on the server. Solid-color fixtures cannot demonstrate visual concealment.</p><img id="preview" alt="Authorized fixture preview"><button id="reveal">Reveal fixture explicitly</button><section id="timeline" hidden><h3>Sampled frames and unsampled intervals</h3><p id="sampling"></p><svg id="coverage" viewBox="0 0 800 50" role="img" aria-label="Sampling timeline"></svg><div id="frame-buttons"></div></section><p id="local-score"></p><pre id="evidence"></pre><details id="review-note" open><summary>Optional note</summary><label>Review note <textarea id="note" rows="3"></textarea></label></details><div id="training-label-field" hidden><label for="training-label">Training label (optional)</label><select id="training-label"><option value="">No label</option><option value="breastfeeding">Breastfeeding</option><option value="skin_to_skin">Skin-to-skin without feeding</option><option value="bottle_feeding">Bottle feeding</option><option value="holding_baby">Holding a baby</option><option value="swimwear">Swimwear</option><option value="underwear">Underwear</option><option value="visible_exposure">Visible intimate-area exposure</option><option value="statue_or_sculpture">Statue or sculpture</option><option value="other">Other</option><option value="unclear">Unclear</option></select><p>This label records what you see. Choose the moderation decision separately.</p></div><p id="breastfeeding-guidance" hidden>Check for other policy violations before approving breastfeeding.</p><div><button id="approve">Approve</button><button id="approve-breastfeeding" hidden>Approve as breastfeeding</button><button id="reject">Reject</button></div><p id="decision-description">Approval commits a human workflow decision. Publication is a separate guarded step.</p></section>
+<section id="approved-training" hidden>
+<h2>Label an approved image</h2>
+<div id="approved-training-set" hidden>
+<label for="approved-training-list">Choose a submission</label>
+<select id="approved-training-list"></select>
+</div>
+<label for="approved-training-id">Submission ID</label>
+<input id="approved-training-id" type="text" autocomplete="off" spellcheck="false">
+<button id="approved-training-reveal">Reveal approved image</button>
+<div id="approved-training-fields" hidden>
+<img id="approved-training-preview" alt="Revealed approved image">
+<label for="approved-training-label">Training label</label>
+<select id="approved-training-label">
+<option value="">Choose a label</option>
+<option value="breastfeeding">Breastfeeding</option>
+<option value="skin_to_skin">Skin-to-skin without feeding</option>
+<option value="bottle_feeding">Bottle feeding</option>
+<option value="holding_baby">Holding a baby</option>
+<option value="swimwear">Swimwear</option>
+<option value="underwear">Underwear</option>
+<option value="visible_exposure">Visible intimate-area exposure</option>
+<option value="statue_or_sculpture">Statue or sculpture</option>
+<option value="other">Other</option>
+<option value="unclear">Unclear</option>
+</select>
+<button id="approved-training-save">Save label</button>
+</div>
+<p id="approved-training-message" role="status"></p>
+</section>
+</main></body></html>

@@ -1,0 +1,7 @@
+# Optional experimental CPU detector, tested on Windows Python 3.12.
+# Install base requirements separately; no GPU, transformers, torch or hosted client.
+onnxruntime==1.32.0
+numpy==2.5.5
+flatbuffers==25.12.19
+packaging==26.3
+protobuf==7.36.2

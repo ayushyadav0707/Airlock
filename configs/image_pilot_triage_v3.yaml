@@ -1,0 +1,3 @@
+# Weak independent exposure findings go to review. Scores are uncalibrated.
+policy_version: image-pilot-exposure-triage-v1
+reject_min_score: 0.35

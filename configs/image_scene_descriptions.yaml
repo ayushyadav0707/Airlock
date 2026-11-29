@@ -1,0 +1,35 @@
+schema_version: 1
+weight: 0.25
+prompts:
+  breastfeeding:
+    - "A breastfeeding baby is nursing directly from the caregiver's breast."
+    - "A baby is feeding at the breast while being supported in the caregiver's arms."
+    - "An infant is latched at the breast, feeding during close contact with a caregiver."
+  skin_to_skin:
+    - "A newborn rests against a caregiver's bare chest during skin-to-skin care."
+    - "A caregiver cuddles a sleeping baby against the skin of their chest."
+    - "A resting infant is positioned upright on the caregiver's bare upper chest."
+  bottle_feeding:
+    - "An adult gives a baby milk from a baby bottle."
+    - "A baby is drinking from a feeding bottle held at its mouth."
+    - "A caregiver holds a bottle while feeding an infant."
+  holding_baby:
+    - "An adult holds a baby in their arms while looking at the baby's visible face."
+    - "A caregiver holds, cuddles or plays with an infant who is awake."
+    - "An adult raises a baby to face level and smiles at the child."
+  swimwear:
+    - "A person wears a bathing suit made for swimming."
+    - "A swimmer wears a swimming costume by a pool or at the beach."
+    - "A person dressed in a bikini, one-piece swimsuit, swim trunks or competition swimwear."
+  underwear:
+    - "A photograph of ordinary undergarments such as boxers, briefs, a bra, or underpants."
+    - "Underwear intended as a base layer worn under everyday clothing."
+    - "A clothing photograph featuring an underwear garment."
+  statue_or_sculpture:
+    - "A three-dimensional statue or sculpture made of stone, bronze, or wood."
+    - "A work of sculpture on display in a museum or in an outdoor setting."
+    - "A sculpted figure, carved object or public monument on a pedestal."
+  other:
+    - "A person wearing regular clothes outdoors on a path or sidewalk."
+    - "A person jogging, running, walking, or exercising in a T-shirt and athletic shorts."
+    - "An ordinary landscape, building, household scene or daily activity."

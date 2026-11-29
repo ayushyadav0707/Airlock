@@ -1,0 +1,5 @@
+schema_version: 1
+mode: synthetic_preparation_only
+seed: 42
+max_metadata_bytes: 65536
+max_rows: 256

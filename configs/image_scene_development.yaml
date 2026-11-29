@@ -1,0 +1,20 @@
+schema_version: 1
+model_version: airlock-image-scene-siglip-development-v1
+labels:
+  - breastfeeding
+  - skin_to_skin
+  - bottle_feeding
+  - holding_baby
+  - swimwear
+  - underwear
+  - statue_or_sculpture
+  - other
+optimizer:
+  iterations: 900
+  learning_rate: 0.8
+  l2: 0.01
+development_folds: 5
+seed: 42
+center_view:
+  trim_divisor: 8
+  minimum_logit_gap: 0.25

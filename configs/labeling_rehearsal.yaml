@@ -1,0 +1,6 @@
+schema_version: 1
+mode: synthetic_metadata_rehearsal_only
+minimum_gap_days: 14
+max_artifact_bytes: 65536
+max_items: 256
+max_events: 32

@@ -1,0 +1,10 @@
+# Initial local operational defaults; no measured availability/capacity claim.
+schema_version: 1
+limits:
+  heartbeat_max_bytes: 4096
+  heartbeat_min_interval_seconds: 1
+  heartbeat_max_age_seconds: 15
+  heartbeat_future_tolerance_seconds: 1
+  database_query_seconds: 1
+  database_max_progress_callbacks: 1000
+  database_progress_instructions: 1000

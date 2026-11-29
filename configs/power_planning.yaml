@@ -1,0 +1,10 @@
+# Engineering work envelope, not a scientific power/sample-size decision.
+schema_version: 1
+limits:
+  max_scenarios: 6
+  max_source_rows: 2000
+  max_cluster_count: 1000
+  max_simulations: 1000
+  max_bootstrap_replicates: 10000
+  max_simulated_rows: 5000
+  max_nested_row_visits: 2000000

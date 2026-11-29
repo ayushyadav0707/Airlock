@@ -1,0 +1,8 @@
+policy_version: mock-review-v1
+mode: framework_mock
+eligible_reason: MOCK_UNCERTAIN
+allowed_verdicts:
+  - APPROVE
+  - REJECT
+allow_failure_override: false
+allow_escalation_review: false

@@ -1,0 +1,10 @@
+# Local NudeNet 320n from the hash-pinned 3.4.2 wheel in requirements-exposure.txt.
+# Published metadata says MIT; the packaged LICENSE and upstream license are AGPLv3.
+# This records review of the pinned artifacts for local use; distribution needs review.
+package_version: '3.4.2'
+opencv_version: '4.13.0.92'
+model_path: storage/models/nudenet/320n.onnx
+model_sha256: c15d8273adad2d0a92f014cc69ab2d6c311a06777a55545f2c4eb46f51911f0f
+model_bytes: 12150158
+inference_resolution: 320
+license_reviewed_on: '2026-11-24'

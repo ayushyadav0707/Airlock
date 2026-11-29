@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Airlock scene preview</title>
+  <style>
+    :root { color-scheme: light; font: 16px/1.5 system-ui, sans-serif; color: #172b22; background: #f1f5f2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(100% - 2rem, 40rem); margin: clamp(2rem, 9vw, 5rem) auto; }
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; }
+    p { margin: .65rem 0; }
+    form { margin-top: 1.5rem; padding: clamp(1rem, 4vw, 1.5rem); background: white; border: 1px solid #cfdbd3; border-radius: 12px; }
+    label { display: block; font-weight: 650; }
+    input { display: block; width: 100%; margin: .5rem 0; font: inherit; }
+    button { margin-top: .75rem; padding: .6rem 1rem; border: 1px solid #215744; border-radius: 7px; color: white; background: #215744; font: inherit; cursor: pointer; }
+    button:disabled { opacity: .6; cursor: default; }
+    button:focus-visible, input:focus-visible { outline: 3px solid #287a69; outline-offset: 3px; }
+    small { color: #425a4e; }
+    #result:empty { display: none; }
+    #result { margin-top: 1rem; }
+    #result strong { display: block; }
+  </style>
+  <script src="/scene-preview.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>Airlock scene preview</h1>
+  <p>Try the experimental classifier on a photo from this PC.</p>
+  <form id="preview">
+    <label for="image">Choose a photo</label>
+    <input id="image" type="file" accept="image/jpeg,image/png" aria-describedby="image-help" required>
+    <small id="image-help">JPG or PNG, up to 8 MiB. The photo is processed in memory on this PC.</small>
+    <br>
+    <button id="submit" type="submit">Check image</button>
+    <div id="result" role="status" aria-live="polite"></div>
+  </form>
+  <p><small>Scene estimates and exposure flags appear separately for review.</small></p>
+</main>
+</body>
+</html>

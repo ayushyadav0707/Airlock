@@ -1,0 +1,9 @@
+# Bounded local fixture workload; these are test settings, not production targets.
+schema_version: 1
+authors: 2
+scenarios: [approve, hold, reject, error, timeout]
+copies_per_upload: 3
+concurrency: 4
+request_timeout_seconds: 5
+drain_timeout_seconds: 30
+poll_seconds: 0.1

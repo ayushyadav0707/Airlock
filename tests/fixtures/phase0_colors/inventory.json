@@ -1,0 +1,38 @@
+[
+  {
+    "dataset_id": "airlock-harmless-colors",
+    "dataset_version": "v1",
+    "fixture_path": "color-blue.ppm",
+    "item_id": "color-blue",
+    "media_sha256": "04faab33a84e164db9eb04951e63c9a8333aa50dcf10f30bb488950d0bfe8462",
+    "near_duplicate_group": null,
+    "origin_group": "airlock-color-generator-v1",
+    "source_id": "project-authored-colors",
+    "split": "train",
+    "video_id": null
+  },
+  {
+    "dataset_id": "airlock-harmless-colors",
+    "dataset_version": "v1",
+    "fixture_path": "color-green.ppm",
+    "item_id": "color-green",
+    "media_sha256": "ec50c23e7628203ac5c9cab8a98ebd3aa7ac13819d45ab702a2d7239abea2e6f",
+    "near_duplicate_group": null,
+    "origin_group": "airlock-color-generator-v1",
+    "source_id": "project-authored-colors",
+    "split": "train",
+    "video_id": null
+  },
+  {
+    "dataset_id": "airlock-harmless-colors",
+    "dataset_version": "v1",
+    "fixture_path": "color-red.ppm",
+    "item_id": "color-red",
+    "media_sha256": "10c26cfa0a7fc676cfe5fa5f225f016cae335764114a3727dfac4a3258df66e2",
+    "near_duplicate_group": null,
+    "origin_group": "airlock-color-generator-v1",
+    "source_id": "project-authored-colors",
+    "split": "train",
+    "video_id": null
+  }
+]

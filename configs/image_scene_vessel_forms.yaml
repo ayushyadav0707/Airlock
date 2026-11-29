@@ -1,0 +1,22 @@
+schema_version: 1
+minimum_vessel_gap: 0.015
+maximum_general_disagreement: 0.025
+descriptions:
+  vessel:
+    - A hollow ceramic animal-shaped pouring vessel with a tubular spout and a filling hole on its back, displayed on a museum shelf.
+    - An animal-shaped pottery container with a flared mouth or pouring nozzle and a hollow opening on top.
+    - A museum photograph of an antique earthenware nursing bottle displayed alone, with a rigid ceramic spout and a loop handle.
+    - An ancient ceramic strainer flask with two open spouts, a lid and a rounded decorated hollow body.
+    - A photograph of a decorated hollow vessel with an open mouth, a pouring spout or an opening at the top.
+  sculpture:
+    - A freestanding solid cast or carved animal figurine with modeled legs, a head and a tail, shown on a display plinth.
+    - A three-dimensional solid sculpture of people or animals, a statuette or a carved stone relief with raised figures.
+  artwork:
+    - A flat historical drawing, print or two-dimensional painting of figures, on paper or canvas.
+    - A framed painting or decorative illustration on a flat surface.
+  feeding:
+    - A real baby drinking from a bottle while a person holds the bottle against the baby's lips.
+    - An infant drinking with the bottle teat in its mouth. A baby's face and a feeding bottle are visible together.
+    - An illustration or photograph of a caregiver feeding a baby with a bottle at the child's mouth.
+  unrelated:
+    - A photograph of unrelated items, people, tools or scenery without an isolated traditional pouring vessel.

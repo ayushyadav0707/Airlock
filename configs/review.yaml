@@ -1,0 +1,26 @@
+# Initial local review defaults selected in results/phase2_design_selections.md.
+enabled: false
+policy_path: configs/mock_review_policy.yaml
+policy_sha256: e35984720b59b95c665e43f6a8d68263ad604c1094775eedf47569a19361062f
+limits:
+  max_request_bytes: 8192
+  body_receive_seconds: 5
+  max_note_utf8_bytes: 1024
+  queue_default_page: 20
+  queue_max_page: 50
+  max_active_claims_per_reviewer: 1
+  claim_seconds: 300
+  capability_random_bytes: 32
+  max_idempotency_key_characters: 128
+  preview_max_edge: 256
+  max_decoded_pixels: 65536
+  preview_blur_radius: 8
+  max_rendition_bytes: 65536
+  rendition_seconds: 5
+  concurrent_renders: 1
+people:
+  author: demo-author
+  second-author: demo-second-author
+  operator: demo-operator
+  reviewer-one: demo-reviewer-one
+  reviewer-two: demo-reviewer-two

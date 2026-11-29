@@ -1,0 +1,24 @@
+schema_version: 1
+minimum_photo_gap: 0.003
+minimum_object_gap: 0.006
+minimum_holding_gap: 0.012
+minimum_bottle_crop_gap: 0.008
+maximum_bottle_wide_disagreement: 0.025
+minimum_artwork_gap: 0.02
+minimum_artwork_holding_crop_gap: 0.0005
+descriptions:
+  bottle_feeding:
+    - A baby drinking milk from a bottle, with the rubber teat in the infant's mouth.
+    - A photograph of a caregiver tilting a feeding bottle to a newborn baby's lips.
+    - Nurses holding bottles to the mouths of newborn infants in a nursery.
+  holding_baby:
+    - A clothed caregiver cradling a baby whose face and mouth point up at the adult.
+    - A parent holding a bundled newborn at the shoulder with its face visible.
+    - An adult carrying a resting infant across their lap with empty hands supporting the infant.
+  bottle_only:
+    - A standalone feeding bottle with a rubber teat, held by a hand or displayed as an object.
+    - A product photograph of a baby bottle. No infant is in view.
+    - A close-up of a milk bottle and its nipple against a plain background.
+  breastfeeding:
+    - A baby suckling directly from a breast while being cradled by a caregiver.
+    - An infant feeding with its lips on the caregiver's breast.

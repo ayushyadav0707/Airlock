@@ -1,0 +1,58 @@
+# Local secrets; keep shareable environment templates.
+.env
+.env.*
+*.env
+!.env.example
+!.env.template
+*.pem
+*.key
+
+# Python environments, caches, and generated build output.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Frontend dependencies and generated output.
+node_modules/
+.next/
+coverage/
+
+# Local storage and scratch work. Raw sensitive media stays outside the repo.
+/data/
+/storage/
+/tmp/
+/temp/
+/output/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.log
+
+# Machine-specific files.
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Keep raw evaluation and review artifacts local.
+/results/*
+!/results/datasets.md
+!/results/framework_completion_2026-11-24.md
+!/results/framework_completion_scope_2026-11-24.md
+!/results/phase0_exit.md
+!/results/phase0_readiness.md
+!/results/phase1_local_exit.md
+!/results/phase2_design_selections.md
+# Metadata-only inputs for the study readiness checks.
+!/results/policy_guide_freeze_candidate_2026-11-23_v3.json
+!/results/phase2_scoped_acceptance_2026-11-23.json
+!/results/solo_free_validation_start_2026-11-22.json
+!/results/stage_a_admission_worksheet_2026-11-24.json

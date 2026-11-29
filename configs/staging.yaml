@@ -1,0 +1,7 @@
+# Single-host private fixture staging bounds; not a production capacity claim.
+schema_version: 1
+limits:
+  readiness_timeout_seconds: 30
+  monitor_interval_seconds: 1
+  unhealthy_checks_before_exit: 3
+  api_limit_concurrency: 32

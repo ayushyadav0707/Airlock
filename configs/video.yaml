@@ -1,0 +1,24 @@
+enabled: false
+tools:
+  ffmpeg:
+    command: ffmpeg
+    sha256: 72a489eccd008c2ec2c0a5856c5c75bc3d8bbfa90166c4566865c246445e6aa3
+  ffprobe:
+    command: ffprobe
+    sha256: 19202b23c0043f15ad1b7bce2344f406fd52bd6efd8f995ce02e7392a1cec52f
+limits:
+  max_file_bytes: 49152
+  max_request_bytes: 65536
+  max_duration_seconds: 180
+  normal_path_seconds: 60
+  normal_fps: 1.0
+  extended_fps: 0.5
+  max_frames: 200
+  source_max_frames: 360
+  source_edge: 32
+  proxy_edge: 16
+  tool_seconds: 10
+  layer1_seconds: 30
+  lease_seconds: 45
+  top_k: 3
+  feature_cutoff: 0.5

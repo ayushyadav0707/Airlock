@@ -1,0 +1,16 @@
+schema_version: 1
+fit:
+  learning_rate: 0.8
+  iterations: 760
+  l2: 0.001
+detail_weight: 2.5
+crop_relevance_scale: 35.0
+contact_weight: 4.0
+minimum_photo_gap: 0.004
+minimum_marginal_primary_photo_gap: -0.012
+minimum_marginal_secondary_photo_gap: -0.025
+minimum_close_photo_gap: 0.001
+minimum_marginal_photo_logit_gap: 0.95
+minimum_feeding_review_logit_gap: 0.85
+minimum_holding_logit_gap: 0.85
+minimum_skin_logit_gap: 1.15

@@ -1,0 +1,33 @@
+schema_version: 1
+minimum_metal_vessel_gap: 0.020
+minimum_general_vessel_gap: 0.003
+minimum_review_feeding_mean_gap: 0.006
+maximum_review_feeding_view_disagreement: 0.005
+minimum_review_feeding_detail_gap: 0.020
+minimum_holding_detail_gap: 0.001
+minimum_confirmed_feeding_detail_gap: 0.012
+descriptions:
+  feeding:
+    - A tilted baby bottle with its teat touching the lips of an infant feeding in a nurse's arms.
+    - An archival photograph of a nurse holding a newborn and giving the infant milk from a bottle pressed against the mouth.
+    - A close view of a baby drinking, with a bottle angled across the adult's hand to reach the baby's lips.
+    - An infant under a blanket drinks from a nursing bottle, whose nipple can be seen at the infant's mouth.
+  holding:
+    - A clothed adult standing and cradling a wrapped infant across both arms, in a room with other adults.
+    - A photograph of a caregiver carrying a bundled newborn sideways with both hands supporting the child.
+    - A baby wrapped in a blanket is held across the adult's body, with its head resting against the adult's arm.
+    - A group of adults standing and talking while one holds a wrapped infant across her chest with both arms.
+  skin_to_skin:
+    - A newborn held upright against the caregiver's bare chest for skin-to-skin care, with bare skin touching.
+    - A caregiver with an infant resting directly on the skin of their upper torso.
+  breastfeeding:
+    - An infant feeding directly at the caregiver's breast, with its mouth against the breast.
+  metal_vessel:
+    - An antique pewter feeding cup with a wide open cylindrical top and a long bent hollow metal spout emerging near the bottom.
+    - A catalog photograph of an isolated silver-colored tankard, beaker or metal feeding pot with a protruding curved pouring tube.
+    - A hollow old metal drinking vessel with a wide circular mouth and a side spout, displayed as a museum object.
+  sculpture:
+    - A solid bronze or pewter statuette, or a metal cast figure representing a person or an animal on a museum display plinth.
+    - A carved portrait bust, standing statue, animal figurine or figurative relief with a modeled body and no functional spout.
+  unrelated:
+    - A flat drawing, ordinary unrelated photograph or display of an object without the shape of a pouring cup or feeding vessel.

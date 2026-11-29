@@ -1,0 +1,29 @@
+schema_version: 1
+minimum_style_gap: 0.02
+minimum_scene_gap: 0.005
+style:
+  illustration:
+    - "A stylized illustration of a person and a baby."
+    - "A flat vector illustration or cartoon of infant care, drawn with simplified colors and outlines."
+    - "An illustration, drawing or painting of an adult with an infant."
+  photo:
+    - "A photograph of a real person and a baby with realistic lighting and detailed textures."
+    - "A camera photo of a real-life infant-care scene."
+    - "A real photograph with natural skin, hair and fabric detail."
+scene:
+  breastfeeding:
+    - "A drawing of a breastfeeding baby with its mouth latched onto the caregiver\u2019s breast."
+    - "An illustration of nursing an infant directly from the breast, with the infant\u2019s mouth against the nipple."
+    - "A breastfeeding illustration in which a baby feeds at a mother\u2019s breast in a cradle hold."
+  holding_baby:
+    - "A vector illustration of a clothed adult cradling a baby in both arms, with the baby\u2019s face away from the breast."
+    - "A drawing of an adult holding a baby without feeding, with the baby resting sideways across the forearms."
+    - "A painting or cartoon of a caregiver cuddling a clothed, resting baby."
+  skin_to_skin:
+    - "A drawing of a newborn resting against the bare chest of an adult for skin-to-skin care."
+    - "A skin-to-skin care illustration showing an infant held upright against a bare upper chest."
+    - "An illustration of a baby sleeping on the skin of a caregiver\u2019s torso during kangaroo care."
+  bottle_feeding:
+    - "A drawing of a caregiver feeding an infant with a baby bottle pressed to the mouth."
+    - "A cartoon of a baby drinking from a bottle held by an adult."
+    - "A bottle-feeding illustration with a visible milk bottle tilted toward the mouth of a baby."

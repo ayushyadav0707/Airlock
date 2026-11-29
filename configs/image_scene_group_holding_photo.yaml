@@ -1,0 +1,11 @@
+schema_version: 1
+fit:
+  learning_rate: 2.0
+  iterations: 500
+  l2: 0.002
+detail_weight: 1.0
+minimum_photo_gap: 0.004
+minimum_secondary_photo_gap: 0.001
+minimum_logit_gap: 0.55
+minimum_garment_logit_gap: 1.1
+minimum_skin_logit_gap: 1.7

@@ -1,0 +1,8 @@
+policy_version: local-review-score-hold-v1
+mode: experimental_local
+eligible_reason: LOCAL_SCORES_UNVALIDATED
+allowed_verdicts:
+  - APPROVE
+  - REJECT
+allow_failure_override: false
+allow_escalation_review: false

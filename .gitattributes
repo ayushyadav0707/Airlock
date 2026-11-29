@@ -1,0 +1,7 @@
+# Saved evidence and instruction bindings depend on exact file bytes.
+# Ruff enforces LF in Python source; Git must preserve existing CRLF/LF identities.
+* -text
+*.ppm binary
+*.mkv binary
+*.pdf binary
+*.zip binary

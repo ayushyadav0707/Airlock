@@ -1,0 +1,23 @@
+# Initial local-demo defaults, not measured operating points or ML thresholds.
+mode: framework_mock
+mock_scenarios: true
+policy_version: mock-routing-v1
+model_version: mock-detector-v1
+limits:
+  max_file_bytes: 1024
+  max_request_bytes: 8192
+timeouts:
+  detector_seconds: 0.25
+  layer1_seconds: 0.5
+  lease_seconds: 5.0
+  poll_seconds: 0.1
+  sqlite_seconds: 5.0
+  startup_seconds: 15.0
+  http_seconds: 5.0
+  shutdown_seconds: 5.0
+simulation:
+  approve_max: 0.25
+  reject_min: 0.75
+  approve_score: 0.1
+  hold_score: 0.5
+  reject_score: 0.9

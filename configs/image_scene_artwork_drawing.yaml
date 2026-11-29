@@ -1,0 +1,16 @@
+schema_version: 1
+holding_review_minimum_wide_gap: 0.0085
+minimum_style_gap: 0.02
+minimum_full_scene_gap: 0.014
+minimum_detail_scene_gap: 0.016
+style:
+  drawing:
+    - "A flat red chalk, charcoal or pencil drawing of figures on a sheet of paper. The lines and soft shading are pencil or chalk marks."
+    - "A two-dimensional paper artwork made of drawn strokes, a sketch, an etching or a lithograph."
+    - "A photograph of a flat drawing with light and dark strokes on paper and a visible paper background."
+  sculpture:
+    - "A photograph of physically raised, carved or molded figures with real depth, highlights and cast shadows."
+    - "A three-dimensional statue or relief made of stone, plaster, fired clay, carved wood or metal."
+    - "Solid sculpted figures with reflective or carved surfaces and physical relief on a panel."
+  photo:
+    - "A real camera photo of living people or a scene with natural lighting and photographic textures."

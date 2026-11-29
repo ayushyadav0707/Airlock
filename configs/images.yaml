@@ -1,0 +1,13 @@
+enabled: false
+limits:
+  max_upload_bytes: 8388608
+  max_request_bytes: 8388608
+  max_dimension: 8192
+  max_pixels: 16777216
+  normalized_edge: 1024
+  max_normalized_bytes: 4194304
+  decode_seconds: 5
+  body_receive_seconds: 15
+  max_text_bytes: 1048576
+  max_session_images: 32
+  max_session_bytes: 67108864

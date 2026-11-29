@@ -1,0 +1,11 @@
+# Pre-run descriptive sampling design; values are initial choices, not ML gates.
+seed: 42
+trials: 1000
+durations: [15, 60, 180]
+sampling_fps: [0.5, 1, 2]
+marker_seconds: [0.1, 0.25, 0.5, 1, 2]
+source_fps: 10
+source_edge: 16
+max_frames: 200
+monte_carlo_tolerance: 0.08
+tool_seconds: 10

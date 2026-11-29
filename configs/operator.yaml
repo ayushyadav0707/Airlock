@@ -1,0 +1,15 @@
+# Engineering bounds/defaults for the local operator UI, not operating thresholds.
+schema_version: 1
+mode: local_operator_framework
+limits:
+  max_source_frames: 6000
+  max_source_fps: 120
+  max_sample_fps: 30
+  max_samples: 600
+  max_latency_samples: 10000
+sampling_defaults:
+  frame_count: 1800
+  source_fps: 30
+  sample_fps: 1
+  sample_cap: 200
+  marker_frames: 15

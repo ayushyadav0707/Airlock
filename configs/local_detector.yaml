@@ -1,0 +1,19 @@
+enabled: false
+routing: hold_all
+approve_threshold: null
+reject_threshold: null
+model_path: storage/models/falconsai-nsfw-onnx/model_quantized.onnx
+model_sha256: d9afb1e057104e6cc8616d174f0f6a8b8b0389c839eea7d5efa4bdf1a77efd27
+model_bytes: 87333629
+repository: onnx-community/nsfw_image_detection-ONNX
+revision: 1ceb3c7fe1e9f3f2507e6df577437f23a9149fd5
+processor_sha256: ae9bb157b9629887cc74913a4e7c12c9308f374f0930e8072320e8f2e1583c5e
+runtime_version: 1.32.0
+numpy_version: 2.5.5
+limits:
+  inference_seconds: 15
+  lease_seconds: 30
+  threads: 2
+  max_output_bytes: 16384
+  max_input_bytes: 4194304
+  max_input_pixels: 1048576

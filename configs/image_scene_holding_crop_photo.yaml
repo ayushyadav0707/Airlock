@@ -1,0 +1,18 @@
+schema_version: 1
+fit:
+  learning_rate: 1.0
+  iterations: 750
+  l2: 0.001
+detail_weight: 2.0
+crop_relevance_scale: 35.0
+minimum_photo_gap: 0.004
+minimum_secondary_photo_gap: 0.001
+minimum_marginal_primary_photo_gap: -0.012
+minimum_marginal_secondary_photo_gap: -0.030
+minimum_marginal_photo_logit_gap: 0.8
+minimum_marginal_photo_supporting_crops: 2
+minimum_logit_gap: 0.48
+minimum_garment_logit_gap: 1.1
+minimum_skin_logit_gap: 1.15
+minimum_bottle_logit_gap: 0.75
+minimum_sculpture_review_logit_gap: 1.4

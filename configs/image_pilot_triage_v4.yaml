@@ -1,0 +1,4 @@
+# Experimental local routing using raw detector scores.
+policy_version: image-pilot-exposure-triage-v1
+reject_min_score: 0.35
+approve_below_score: 0.30

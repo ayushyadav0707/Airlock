@@ -1,0 +1,357 @@
+{
+  "acquired_items": 0,
+  "approved_items": 0,
+  "authorization": {
+    "acquisition": false,
+    "annotation": false,
+    "automatic_routing": false,
+    "confirmation": false,
+    "inference": false
+  },
+  "base_commit": "1c7e4b37128a1538082ea886604ba811377195c0",
+  "current_source_recheck": {
+    "image_accessed": false,
+    "method": "official catalog and policy pages via web text views",
+    "observed_on": "2026-11-24",
+    "raw_http_hashes_available": false,
+    "source_use_decision": null,
+    "sources": [
+      {
+        "observation": "Designated OA images use a CC0 route. Collection data and image rights are distinct.",
+        "url": "https://www.metmuseum.org/policies/image-resources"
+      },
+      {
+        "observation": "Explains image-specific OA designation and possible residual third-party rights.",
+        "url": "https://www.metmuseum.org/policies/frequently-asked-questions-image-and-data-resources"
+      },
+      {
+        "observation": "Distinguishes OA materials from restricted materials. Page reports last update October 25, 2018.",
+        "url": "https://www.metmuseum.org/policies/terms-and-conditions"
+      }
+    ]
+  },
+  "dataset_versions": [
+    "none_admitted"
+  ],
+  "date": "2026-11-24",
+  "enrolled_items": 0,
+  "instructions": {
+    "docs/CONTENT_POLICY.md": "adb95be951df966657c2f79d845059a38090ff2e968aedc6132cadd073bf4976",
+    "docs/LABELING_GUIDE.md": "08a2206a3a7af439be5a3b572fc7e97e2b182c664cd3818412c6600f71ba44e8"
+  },
+  "items": [
+    {
+      "acquisition": {
+        "acquired_at": null,
+        "authorized_route": null,
+        "normalized_media_sha256": null,
+        "original_media_sha256": null,
+        "status": "not_acquired",
+        "version": null
+      },
+      "admission": {
+        "approved_at": null,
+        "approved_scope": null,
+        "canonical_register_reference": null,
+        "reviewer": null,
+        "status": "pending"
+      },
+      "candidate_id": "met-436535",
+      "creator_metadata": "Vincent van Gogh",
+      "curation_group_verified": null,
+      "dependence": {
+        "creator_metadata_group": "vincent-van-gogh",
+        "near_duplicate_group": null,
+        "origin_group": null,
+        "source_group": "met",
+        "statistical_independence_established": false
+      },
+      "enrollment": {
+        "inventory_reference": null,
+        "split": null,
+        "status": "not_enrolled"
+      },
+      "metadata_recheck": {
+        "copy_specific_rights_verified": false,
+        "fresh_text_observed": true,
+        "object_number": "1993.132",
+        "raw_response_sha256": null,
+        "rights_marker_in_text": "Public Domain",
+        "text_crawl_freshness": "web tool reported crawled today"
+      },
+      "observed_title": "Wheat Field with Cypresses",
+      "official_page": "https://www.metmuseum.org/art/collection/search/436535",
+      "proposed_curation_group": "landscape",
+      "rights": {
+        "evidence_reference": null,
+        "exact_designated_asset_version": null,
+        "oa_marker_observed_in_text": true,
+        "permitted_use": null,
+        "reviewed_at": null,
+        "reviewer": null,
+        "status": "pending_item_use_decision"
+      },
+      "safety": {
+        "authorized_preview_route": null,
+        "evidence_reference": null,
+        "preview_identity": null,
+        "reviewed_at": null,
+        "reviewer": null,
+        "starter_scope_eligible": null,
+        "status": "not_reviewed",
+        "whole_candidate_viewed": null
+      },
+      "status": "UNAPPROVED_METADATA_LEAD",
+      "storage_retention": {
+        "access_roles": null,
+        "backup_restore_procedure": null,
+        "deletion_withdrawal_procedure": null,
+        "hosted_access_approved": false,
+        "location": null,
+        "retention_rule": null,
+        "status": "pending"
+      }
+    },
+    {
+      "acquisition": {
+        "acquired_at": null,
+        "authorized_route": null,
+        "normalized_media_sha256": null,
+        "original_media_sha256": null,
+        "status": "not_acquired",
+        "version": null
+      },
+      "admission": {
+        "approved_at": null,
+        "approved_scope": null,
+        "canonical_register_reference": null,
+        "reviewer": null,
+        "status": "pending"
+      },
+      "candidate_id": "met-436524",
+      "creator_metadata": "Vincent van Gogh",
+      "curation_group_verified": null,
+      "dependence": {
+        "creator_metadata_group": "vincent-van-gogh",
+        "near_duplicate_group": null,
+        "origin_group": null,
+        "source_group": "met",
+        "statistical_independence_established": false
+      },
+      "enrollment": {
+        "inventory_reference": null,
+        "split": null,
+        "status": "not_enrolled"
+      },
+      "metadata_recheck": {
+        "copy_specific_rights_verified": false,
+        "fresh_text_observed": true,
+        "object_number": "49.41",
+        "raw_response_sha256": null,
+        "rights_marker_in_text": "Public Domain",
+        "text_crawl_freshness": "web tool reported crawled today"
+      },
+      "observed_title": "Sunflowers",
+      "official_page": "https://www.metmuseum.org/art/collection/search/436524",
+      "proposed_curation_group": "still_life",
+      "rights": {
+        "evidence_reference": null,
+        "exact_designated_asset_version": null,
+        "oa_marker_observed_in_text": true,
+        "permitted_use": null,
+        "reviewed_at": null,
+        "reviewer": null,
+        "status": "pending_item_use_decision"
+      },
+      "safety": {
+        "authorized_preview_route": null,
+        "evidence_reference": null,
+        "preview_identity": null,
+        "reviewed_at": null,
+        "reviewer": null,
+        "starter_scope_eligible": null,
+        "status": "not_reviewed",
+        "whole_candidate_viewed": null
+      },
+      "status": "UNAPPROVED_METADATA_LEAD",
+      "storage_retention": {
+        "access_roles": null,
+        "backup_restore_procedure": null,
+        "deletion_withdrawal_procedure": null,
+        "hosted_access_approved": false,
+        "location": null,
+        "retention_rule": null,
+        "status": "pending"
+      }
+    },
+    {
+      "acquisition": {
+        "acquired_at": null,
+        "authorized_route": null,
+        "normalized_media_sha256": null,
+        "original_media_sha256": null,
+        "status": "not_acquired",
+        "version": null
+      },
+      "admission": {
+        "approved_at": null,
+        "approved_scope": null,
+        "canonical_register_reference": null,
+        "reviewer": null,
+        "status": "pending"
+      },
+      "candidate_id": "met-435883",
+      "creator_metadata": "Paul C\u00e9zanne",
+      "curation_group_verified": null,
+      "dependence": {
+        "creator_metadata_group": "paul-cezanne",
+        "near_duplicate_group": null,
+        "origin_group": null,
+        "source_group": "met",
+        "statistical_independence_established": false
+      },
+      "enrollment": {
+        "inventory_reference": null,
+        "split": null,
+        "status": "not_enrolled"
+      },
+      "metadata_recheck": {
+        "copy_specific_rights_verified": false,
+        "fresh_text_observed": true,
+        "object_number": "61.101.3",
+        "raw_response_sha256": null,
+        "rights_marker_in_text": "Public Domain",
+        "text_crawl_freshness": "web tool reported crawled today"
+      },
+      "observed_title": "Still Life with Apples and Pears",
+      "official_page": "https://www.metmuseum.org/art/collection/search/435883",
+      "proposed_curation_group": "still_life",
+      "rights": {
+        "evidence_reference": null,
+        "exact_designated_asset_version": null,
+        "oa_marker_observed_in_text": true,
+        "permitted_use": null,
+        "reviewed_at": null,
+        "reviewer": null,
+        "status": "pending_item_use_decision"
+      },
+      "safety": {
+        "authorized_preview_route": null,
+        "evidence_reference": null,
+        "preview_identity": null,
+        "reviewed_at": null,
+        "reviewer": null,
+        "starter_scope_eligible": null,
+        "status": "not_reviewed",
+        "whole_candidate_viewed": null
+      },
+      "status": "UNAPPROVED_METADATA_LEAD",
+      "storage_retention": {
+        "access_roles": null,
+        "backup_restore_procedure": null,
+        "deletion_withdrawal_procedure": null,
+        "hosted_access_approved": false,
+        "location": null,
+        "retention_rule": null,
+        "status": "pending"
+      }
+    },
+    {
+      "acquisition": {
+        "acquired_at": null,
+        "authorized_route": null,
+        "normalized_media_sha256": null,
+        "original_media_sha256": null,
+        "status": "not_acquired",
+        "version": null
+      },
+      "admission": {
+        "approved_at": null,
+        "approved_scope": null,
+        "canonical_register_reference": null,
+        "reviewer": null,
+        "status": "pending"
+      },
+      "candidate_id": "met-48276",
+      "creator_metadata": null,
+      "curation_group_verified": null,
+      "dependence": {
+        "creator_metadata_group": null,
+        "near_duplicate_group": null,
+        "origin_group": null,
+        "source_group": "met",
+        "statistical_independence_established": false
+      },
+      "enrollment": {
+        "inventory_reference": null,
+        "split": null,
+        "status": "not_enrolled"
+      },
+      "metadata_recheck": {
+        "copy_specific_rights_verified": false,
+        "fresh_text_observed": false,
+        "object_api_attempt": {
+          "outcome": "inaccessible via web tool",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/48276"
+        },
+        "object_number": "65.155.62",
+        "raw_response_sha256": null,
+        "rights_marker_in_text": "Public Domain",
+        "text_crawl_freshness": "web tool reported five months old"
+      },
+      "observed_title": "Vase",
+      "official_page": "https://www.metmuseum.org/art/collection/search/48276",
+      "proposed_curation_group": "decorative_object",
+      "rights": {
+        "evidence_reference": null,
+        "exact_designated_asset_version": null,
+        "oa_marker_observed_in_text": true,
+        "permitted_use": null,
+        "reviewed_at": null,
+        "reviewer": null,
+        "status": "pending_item_use_decision"
+      },
+      "safety": {
+        "authorized_preview_route": null,
+        "evidence_reference": null,
+        "preview_identity": null,
+        "reviewed_at": null,
+        "reviewer": null,
+        "starter_scope_eligible": null,
+        "status": "not_reviewed",
+        "whole_candidate_viewed": null
+      },
+      "status": "UNAPPROVED_METADATA_LEAD",
+      "storage_retention": {
+        "access_roles": null,
+        "backup_restore_procedure": null,
+        "deletion_withdrawal_procedure": null,
+        "hosted_access_approved": false,
+        "location": null,
+        "retention_rule": null,
+        "status": "pending"
+      }
+    }
+  ],
+  "kind": "admission_preparation_worksheet_not_inventory",
+  "ml_result_state": "Untested",
+  "ml_wording": "No suitable confirmatory evaluation was run.",
+  "model_version": "not_used",
+  "planned_role": "owner-solo; actual reviewer fields remain null",
+  "policy_version": "0.2",
+  "prior_worksheet": {
+    "path": "results/phase3_admission_worksheet_2026-11-23.json",
+    "sha256": "e77bebb5efa41ec3908efe8ab5178c82df22e71918236d93128dbc91cd02ea08"
+  },
+  "proposed_use": "Stage A process and custody rehearsal using individually admitted benign no-person/no-body images and valid blind labels",
+  "runtime_config_sha256": "c49dd9b3a0ede98d9fbedffc3742c84665bf1f7ab69b1f78eb77d1a84f561d1e",
+  "schema_version": 1,
+  "seed": "not_applicable_no_sampling",
+  "source_observations": {
+    "path": "results/phase3_admission_sources_2026-11-23.json",
+    "sha256": "86b9af39b0e2e846301f8143776f90f7d868b0190119ce95c752f114b2a0e2d5"
+  },
+  "stage": "A",
+  "status": "PREPARATION_ONLY_NO_ADMISSION",
+  "timezone": "Asia/Calcutta"
+}

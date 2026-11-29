@@ -1,0 +1,26 @@
+[
+  {
+    "dataset_version": "v1",
+    "duration": 2,
+    "fixture_path": "colors-2s.mkv",
+    "fps": 2,
+    "frames": 4,
+    "height": 32,
+    "media_sha256": "fdc3b5731d0a4ea17543b20f2827fcacfb52409e090bf1c6b23269805827c9c0",
+    "origin_group": "airlock-color-video-generator-v1",
+    "simulation": true,
+    "width": 32
+  },
+  {
+    "dataset_version": "v1",
+    "duration": 62,
+    "fixture_path": "colors-62s.mkv",
+    "fps": 2,
+    "frames": 124,
+    "height": 32,
+    "media_sha256": "b1ff984318fd7f32e5611186f73f86bd7cc23cb56adb24db65ac7738b9fe86c3",
+    "origin_group": "airlock-color-video-generator-v1",
+    "simulation": true,
+    "width": 32
+  }
+]

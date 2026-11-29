@@ -1,0 +1,6 @@
+# Explicit operator-triggered mock fixture demonstration; never real inference.
+schema_version: 1
+mode: mock_fixture_only
+enabled: true
+policy_version: mock-layer2-routing-v1
+model_version: mock-layer2-detector-v1

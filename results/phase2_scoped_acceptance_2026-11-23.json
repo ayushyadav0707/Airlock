@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-23",
+  "timezone": "Asia/Calcutta",
+  "recorded_at_utc": "2026-11-23T16:24:35.042791+00:00",
+  "base_commit": "1c7e4b37128a1538082ea886604ba811377195c0",
+  "working_tree": "uncommitted local source",
+  "decision": "Phase 2 local Level 3 scoped exit accepted; prepare Phase 3 plan",
+  "phase2_local_exit": "ACCEPTED",
+  "independent_review": "PARTIAL",
+  "accepted_limits": [
+    "Partial independent review; local self-audit does not supply independence",
+    "Browser/video evidence limited to recorded platforms and tool builds",
+    "Maintenance assumes stopped writers and OS-owner custody",
+    "Logout clears client state; captured credentials are not revoked by logout",
+    "No ML benefit, detector validity or production-readiness certification"
+  ],
+  "supersedes_pending_local_exit_status_in": [
+    "results/phase2_exit_readiness_2026-11-23.md",
+    "results/phase2_exit_readiness_2026-11-23.json"
+  ],
+  "evidence_sha256": {
+    "results/phase2_exit_readiness_2026-11-23.md": "9014e2d7b70ff43a6ab3e1c635ee1cef6974f500e032bd420ae3da7a5b60848a",
+    "results/phase2_exit_readiness_2026-11-23.json": "faddcb8d7453f8dc6501a90150ddaa1644b62ce89e2b13462590f8c410d3581e",
+    "results/phase2_self_audit_final_2026-11-23.json": "8c07c7da2cb416eb4b3fda8db7b161ac67715638ab63a4b2b17ff06774397ffc",
+    "results/phase2_native_junction_checks_2026-11-23.json": "030503eb0aad126d7ffd87e5ebc61dd5579306a7e4a438f8e2822b3e1cc2583b",
+    "results/phase2_sampling_e4_provenance.json": "8fbd887092ce28fdff78bcf2e2f71aa2a90368d04a0050bbb45916be56928ada",
+    "results/phase2_independent_partial_review_disposition_2026-11-23.md": "e9ea013145dee2ab6b22a15e7c00897c12de7aee62748f8897388fb6b46dc0f6"
+  },
+  "protected_sha256": {
+    "docs/CONTENT_POLICY.md": "adb95be951df966657c2f79d845059a38090ff2e968aedc6132cadd073bf4976",
+    "configs/evidence_gates.yaml": "0944a2ffde011e7dfd3ca1e8e32353e9d1e80bf5e240cb55af899eebc9ae00f9",
+    "configs/local_detector.yaml": "c49dd9b3a0ede98d9fbedffc3742c84665bf1f7ab69b1f78eb77d1a84f561d1e"
+  },
+  "phase3_step": "PLANNING_ONLY",
+  "phase3_plan": "docs/PHASE3_PLAN.md",
+  "phase3_implementation_started": false,
+  "real_routing": "hold_all",
+  "approve_threshold": null,
+  "reject_threshold": null,
+  "automatic_rejection_enabled": false,
+  "policy_or_gate_freeze_completed": false,
+  "data_admission_or_human_attestation_completed_by_this_step": false,
+  "ml_result_state": "Untested",
+  "ml_wording": "No suitable confirmatory evaluation was run."
+}

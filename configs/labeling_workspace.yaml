@@ -1,0 +1,11 @@
+schema_version: 1
+mode: admitted_fixture_practice_only
+seed: 42
+minimum_gap_days: 14
+max_events: 512
+max_database_bytes: 4194304
+max_request_bytes: 4096
+max_fixture_bytes: 65536
+preview_edge: 12
+preview_blur_radius: 6
+default_port: 8002

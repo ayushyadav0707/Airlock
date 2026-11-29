@@ -1,0 +1,16 @@
+# Toy arithmetic settings ONLY, not owner operating targets or evaluation evidence.
+schema_version: 1
+rows_per_split: 24
+targets:
+  target_flagging_recall: 0.6
+  target_precision_auto_reject: 0.7
+  confidence: 0.8
+  min_reject_items: 3
+bin_edges: [0, 0.25, 0.5, 0.75, 1]
+prevalence: 0.01
+bootstrap_replicates: 40
+min_clusters: 4
+thresholds:
+  grid_intervals: 8
+  bootstrap_replicates: 40
+  min_dependence_clusters: 4

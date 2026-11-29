@@ -1,0 +1,24 @@
+# Adapter implementation defaults only; no runtime or automatic serving enablement.
+schema_version: 1
+limits:
+  timeout_seconds: 10
+  max_input_bytes: 4194304
+  max_response_bytes: 65536
+  max_detections: 1024
+  normalized_edge: 1024
+nudenet:
+  enabled: false
+  package_version: null
+  model_path: null
+  model_sha256: null
+  model_bytes: null
+  inference_resolution: 320
+  license_reviewed_on: null
+openai:
+  enabled: false
+  allow_hosted: false
+  model: omni-moderation-2024-09-26
+  terms_reviewed_on: null
+  content_permission_reviewed_on: null
+  allowed_media_sha256: []
+  required_categories: [sexual]

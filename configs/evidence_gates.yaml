@@ -1,0 +1,411 @@
+# =============================================================================
+# Airlock evidence gates  (schema_version 2)
+#
+# STATUS: TEMPLATE. NOT FROZEN. Only applicable required fields must be filled;
+# disabled-gate fields may remain null. Values marked [Initial default] are starting
+# suggestions, not results, and may be changed before freeze; later changes require a logged amendment and new tag.
+#
+# Binding rule: once `status: frozen` and the git tag is set, this file overrides
+# every other document for experimental claims. The evaluation harness MUST
+# refuse any confirmatory run if: status != frozen, the tag is missing, any
+# required field is null, the test sample was touched for selection, or the
+# comparator is not frozen.
+#
+# Principle: a failed gate narrows the deliverable or the claim. It never
+# licenses a favorable interpretation.
+# =============================================================================
+
+schema_version: 2
+status: draft                 # draft | frozen
+freeze:
+  repository_root: .
+  provenance_record: results/freeze_manifest.json
+  git_tag: null               # e.g. "gates-v1"; set when frozen, before any confirmatory run
+  frozen_on: null
+freeze_verification: >-
+  Resolve the tag to its repository commit; record repository identity, commit
+  SHA, tag, and gate-file SHA256 externally in the freeze manifest and every run
+  ledger. Verify referenced artifacts and reject dirty or mismatched inputs.
+  Do not embed a self-referential gate-file hash or commit SHA in this file.
+amendments: []                # append-only. Each: {date, reason, changed_fields, new_tag}. No silent edits.
+
+# -----------------------------------------------------------------------------
+# 1. Definitions (fixed; changing review routing must not change what is compared)
+# -----------------------------------------------------------------------------
+definitions:
+  unit_of_analysis: submission      # one image or one video; frames are aggregated inside the submission
+  positive_label: VIOLATION
+  negative_label: ALLOW
+  flag: [REJECT, HOLD]              # an output counts as flagged if the verdict is REJECT or HOLD
+  flagging_recall: "P(flag | VIOLATION)"
+  flagging_fpr: "P(flag | ALLOW)"
+  wrongful_auto_rejection_rate: "P(REJECT | ALLOW)"          # always reported separately
+  missed_violation_rate: "P(APPROVE | VIOLATION)"            # equals 1 - flagging_recall
+  auto_reject_precision: "P(VIOLATION | REJECT)"             # reported
+  hold_rate_at_prevalence: "pi * P(HOLD | VIOLATION) + (1 - pi) * P(HOLD | ALLOW)"
+  human_review: not_modeled         # all metrics are pre-human-review
+  three_way_structure_for_operational_systems: true
+  diagnostic_exceptions: [B0, S]
+  report_only_metrics: [wrongful_auto_rejection_rate, missed_violation_rate, auto_reject_precision]
+
+# -----------------------------------------------------------------------------
+# 2. Labels
+# -----------------------------------------------------------------------------
+labels:
+  guide_commit: null                # labeling guide frozen first; commit hash recorded here
+  blind_to_model_scores: true       # labelers never see detector or model output
+  independent_passes: 2             # two labelers, or one labeler with two passes at least 14 days apart [Initial default]
+  adjudication_rule: >-
+    Draft rule in docs/LABELING_GUIDE.md Section 3: the designated adjudicator
+    (identity TBD before guide freeze; solo labeler under the documented default)
+    applies docs/CONTENT_POLICY.md Scope and labels blind to detector/model
+    outputs. Preserve initial disagreements, use adjudicated labels when resolved,
+    and retain unresolved items for strict/lenient analyses. Labeling may not
+    begin until assignments and policy/guide commit hashes are recorded.
+  stored_fields: [initial_labels, initial_disagreement, adjudicated_label, adjudication_status]
+  adjudication_statuses: [agreed, resolved_by_adjudication, unresolved]
+  primary_label_when_resolved: adjudicated_label
+  initial_disagreement_slice_retained: true
+  unresolved_items:
+    retained: true
+    own_slice: true
+    primary_analysis_label: VIOLATION   # strict [Initial default]
+    sensitivity_analysis_label: ALLOW  # lenient
+    flip_rule: "If result states differ between primary and sensitivity analyses, the final state is INCONCLUSIVE."
+
+# -----------------------------------------------------------------------------
+# 3. Data
+# -----------------------------------------------------------------------------
+data:
+  splits: [train, validation, calibration, test_locked]
+  policy_commit: null
+  split_design: framework_only      # preliminary Phase 0 fallback; see results/phase0_readiness.md
+  split_designs:
+    held_out_source: Reserve an entire independent source; develop on remaining sources. Level 1.
+    within_source: Sources may cross splits; preserve origin, duplicate, and video groups. Level 2.
+    framework_only: Safe fixtures and development feasibility; no confirmatory ML claim. Level 3.
+  leakage_groups: [origin_group, near_duplicate_group, video_id]
+  split_manifest_sha256: null
+  cluster_manifest_sha256: null
+  real_account_histories_available: false
+  held_out_source:
+    available: false                # no held-out source in the owner-approved framework-only scope
+    source_ids: []
+    used_in_tuning: false           # must remain false
+  test_locked:
+    sample_id: null
+    touched_for_selection: false    # must remain false
+  slice_min_items_for_claims: 100   # [Initial default]; smaller slices are labeled exploratory
+
+# -----------------------------------------------------------------------------
+# 4. Gate 0: data readiness (decides what MAY BE TESTED, never what may be claimed)
+# -----------------------------------------------------------------------------
+gate0:
+  required:
+    - policy_frozen_with_commit_hash
+    - labeling_guide_frozen
+    - blind_labeling_complete
+    - disputed_labels_preserved
+    - canonical_repository_without_duplicate_specifications
+    - claim_level_split_design_and_dependence_groups_recorded
+    - held_out_source_status_recorded
+    - discordance_and_power_estimated_from_development_data_only
+    - delta_m_recall_floor_review_cap_prevalence_set
+    - comparator_selected_on_development_data_and_frozen
+    - enabled_candidate_configurations_declared_and_hashed
+  feasibility_experiments:
+    allowed: true
+    allowed_data: [train, validation, calibration]   # never the held-out source, never test_locked
+    label_in_all_outputs: "feasibility, not evidence"
+  timing: >-
+    Phase 0 records preliminary readiness and a claim level. Development-only
+    feasibility may continue in later phases. Complete Gate 0 and candidate
+    hashes, then freeze in Phase 3 before confirmatory access. Framework-only
+    fallback may proceed without a confirmatory freeze or fabricated values.
+  framework_only_phase0:
+    owner_decision_on: "2026-11-20"
+    scope_record: docs/LEVEL3_SCOPE.md
+    exit_record: results/phase0_exit.md
+    confirmatory_ml_authorized: false
+    note: Phase 0 framework exit does not satisfy or waive the final ML Gate 0 requirements above.
+  max_testable_claim_level: 3        # preliminary ceiling: no approved data/labels; not a power result
+  output: max_testable_claim_level
+  claim_levels:
+    1:
+      condition: "Power adequate, trustworthy labels, and an untouched independent held-out source."
+      wording: "On the evaluated held-out source, ..."
+    2:
+      condition: "Power adequate, trustworthy labels, and the within-source split design."
+      wording: "Within the evaluated source(s) only, ..."
+    3:
+      condition: "Insufficient admitted evaluation data, inadequate power, or untrustworthy labels."
+      wording: "No ML benefit claim. Pipeline and measurement framework only."
+  note: "A claim level limits benefit hypotheses. Benefit claims require SUPPORTED; descriptive results and all result states must still be reported honestly."
+
+# -----------------------------------------------------------------------------
+# 5. Power and discordance (development data only)
+# -----------------------------------------------------------------------------
+power:
+  data: development_only            # out-of-fold development predictions or pilot data; NEVER test_locked
+  method: cluster_bootstrap_simulation
+  target_power: null                # owner sets
+  report_sha256: null
+  report:
+    - expected_discordant_items
+    - directional_imbalance
+    - minimum_detectable_benefit
+    - probability_all_acceptance_criteria_pass_under_assumed_effect
+    - clustering_design_effect
+  on_inadequate_power: "Set claim level 3 or collect more data."
+  test_discordance: "Never counted before the confirmatory run. Actual test discordance is reported after it."
+
+# -----------------------------------------------------------------------------
+# 6. Operating point and comparator (selected on development data, then frozen)
+# -----------------------------------------------------------------------------
+operating_point:
+  target_precision_auto_reject: 0.98  # [Initial default]
+  target_flagging_recall: 0.95      # [Initial default]; used to set thresholds on the validation split
+  threshold_selection: "Validation split only. Same procedure and three-way structure for operational systems; controls B0 and S are exempt."
+  assumed_prevalence: null          # owner sets; used for hold_rate_at_prevalence
+  sensitivity_prevalences: [0.001, 0.01, 0.05]   # [Initial default]
+  threshold_constraints: "0 <= t_approve < t_reject <= 1; if rejection precision cannot be established, disable auto-rejection and HOLD flagged items."
+  workload_interpretation: "Scenario estimates assuming class-conditional rates transfer; prevalence cannot repair unrepresentative within-class content."
+
+comparator:
+  candidate_pool: [nudenet, openai_moderation, llm_vision]
+  eligible_candidates: []           # no real detector/comparator approved in framework-only scope
+  selection_data: out_of_fold_development_predictions
+  selection_rule: "Lowest development flagging_fpr at the target flagging recall; ties broken by lower hold rate."
+  selected: null                    # choose on development data before final freeze
+  config_id: single_detector
+  on_no_eligible_candidate: "No valid comparison; record UNTESTED and narrow the deliverable."
+
+# -----------------------------------------------------------------------------
+# 7. Statistics
+# -----------------------------------------------------------------------------
+# Hash manifests include provider/detector versions, feature list, sampling,
+# preprocessing, calibration (identity if absent), routing, and thresholds.
+gate_candidate_configs:
+  single_detector:
+    enabled: true
+    config_sha256: null
+    model_manifest_sha256: null
+    thresholds_sha256: null
+  airlock_uncalibrated:
+    enabled: true
+    config_sha256: null
+    model_manifest_sha256: null
+    thresholds_sha256: null
+  airlock_core:
+    enabled: true
+    description: Content-only stacked model with calibration; no account features.
+    config_sha256: null
+    model_manifest_sha256: null
+    thresholds_sha256: null
+  airlock_context:
+    enabled: false
+    config_sha256: null
+    model_manifest_sha256: null
+    thresholds_sha256: null
+  airlock_account_routing:
+    enabled: false
+    config_sha256: null
+    model_manifest_sha256: null
+    thresholds_sha256: null
+
+statistics:
+  interval: two_sided_95            # [Initial default]
+  method: paired_cluster_bootstrap_percentile
+  replicates: 10000                 # [Initial default]
+  seed: null
+  paired: true
+  clustering:
+    unit: dependence_cluster
+    construction: Connected components sharing origin_group, near_duplicate_group, or video_id; missing IDs never join unrelated items.
+    min_dependence_clusters: 30      # [Initial default], justify using development design; not a universal validity guarantee
+    fallback_to_finer_unit: false
+    insufficient_clusters: INCONCLUSIVE
+    source_resampling:
+      enabled: false
+      min_sources: 30                # [Initial default]
+      procedure: If enabled before freeze, resample sources and whole nested dependence clusters; never split a cluster spanning sources.
+      insufficient_sources: INCONCLUSIVE
+    interpretation: Without source resampling, intervals describe only the evaluated sources, including a single held-out source.
+  strata:
+    type: cluster_label_composition
+    values: [ALLOW_only, VIOLATION_only, mixed]
+    procedure: Resample whole clusters within each nonempty stratum, preserving stratum counts and pairing; rebuild composition for each label sensitivity analysis.
+    limitation: Inference is conditional on observed stratum counts; population composition uncertainty is not included.
+  invalid_interval_policy: Missing classes, undefined required gate metrics, insufficient clusters, or degenerate bootstrap distributions force the affected gate INCONCLUSIVE; zero observed events cannot imply certainty. Undefined descriptive slice metrics are reported as unavailable with reasons, not silently dropped.
+  mcnemar: descriptive_only
+  multiplicity: >-
+    Within a gate support requires all acceptance rules. A negative declaration
+    requires a negative_if rule, not mere failure to show support. Intervals are
+    unadjusted; negative declarations and multiple ablations have no familywise
+    error guarantee. Do not select an overall winner from favorable test results.
+
+# -----------------------------------------------------------------------------
+# 8. Gates
+# -----------------------------------------------------------------------------
+gates:
+  G-PRIMARY:
+    enabled: true
+    question: "Does the frozen Airlock configuration beat the frozen best single detector?"
+    system_under_test: airlock_core
+    comparator: single_detector
+    criteria:
+      C1_recall_floor:
+        statistic: "flagging_recall(system)"
+        recall_floor: null          # owner sets: minimum acceptable flagging recall
+        supported_if: "lower bound of the 95% CI >= recall_floor"
+        negative_if: "upper bound of the 95% CI < recall_floor"
+      C2_recall_noninferiority:
+        statistic: "flagging_recall(system) - flagging_recall(comparator)"   # paired
+        delta: null                 # owner sets: largest acceptable recall loss
+        supported_if: "lower bound >= -delta"
+        negative_if: "upper bound < -delta"
+      C3_flagging_fpr_benefit:
+        statistic: "flagging_fpr(comparator) - flagging_fpr(system)"         # paired; positive = fewer false flags
+        m: null                     # owner sets: minimum useful FPR reduction
+        supported_if: "lower bound >= m"
+        negative_if: "upper bound < m"
+      C4_review_cap:
+        statistic: "hold_rate_at_prevalence(system) at operating_point.assumed_prevalence"
+        review_cap: null            # owner sets
+        applies_to: upper_confidence_bound   # the cap is checked against the upper bound, not the point estimate
+        supported_if: "upper bound <= review_cap"
+        negative_if: "lower bound > review_cap"
+    optional_criterion:
+      wrongful_rejection_cap:
+        enabled: false              # report-only unless the owner enables it before freeze
+        max_upper_bound: null
+        supported_if: "upper bound <= max_upper_bound"
+        negative_if: "lower bound > max_upper_bound"
+
+  ablation_gates:
+    template: "Same criteria structure as G-PRIMARY, with the comparator changed as listed. recall_floor, delta, and review_cap are inherited from G-PRIMARY. m is inherited unless a gate-specific value is listed before freeze. Declared candidates may run offline; default use needs component support and confirmation of the exact shipped configuration."
+    A1_combine:
+      enabled: true
+      system: airlock_uncalibrated
+      comparator: single_detector
+    A2_calibration:
+      enabled: true
+      system: airlock_core
+      comparator: airlock_uncalibrated
+      replaces_criterion: C3_flagging_fpr_benefit
+      statistic_override: "expected calibration error reduction"
+      m_calibration: null           # owner sets when A2 is enabled
+      ece_bin_edges: null            # frozen strictly increasing bin edges covering [0, 1]
+      supported_if: "lower bound of ECE(comparator) - ECE(system) >= m_calibration"
+      negative_if: "upper bound of ECE(comparator) - ECE(system) < m_calibration"
+      still_requires: [C1_recall_floor, C2_recall_noninferiority, C4_review_cap]
+    A3_context_check:
+      enabled: false
+      system: airlock_context
+      comparator: airlock_core
+      also_report: [added_latency, added_cost]
+    A4_account_signals:
+      enabled: false
+      system: airlock_account_routing
+      comparator: airlock_core
+      data_requirement: real_account_histories
+      if_data_is_synthetic: "State is UNTESTED for predictive value. Synthetic metadata may test routing code only."
+
+account_signals:
+  allowed_routing_effects: [increase_sampling_density, widen_hold_band, request_review]
+  excluded_from_rejection_scorer: true
+  forbidden_effects: [account_features_in_rejection_score, lower_t_reject, reject_on_account_features_alone]
+  required_property_test: Holding media-derived scores constant, account metadata cannot turn APPROVE or HOLD into REJECT.
+  new_content_evidence: Denser sampling may reveal content evidence and legitimately change the verdict.
+  after_A4_supported: Routing evidence does not authorize a new rejection scorer; broader use needs a separate predefined design and fresh confirmation.
+
+# -----------------------------------------------------------------------------
+# 9. Result states (default use requires support; offline experiments are allowed)
+# -----------------------------------------------------------------------------
+result_states:
+  UNTESTED: "No valid confirmatory run was performed."
+  SUPPORTED: "Every enabled acceptance criterion passes with valid intervals and evidence safeguards satisfied."
+  NEGATIVE_FOR_ADOPTION: "At least one enabled negative_if rule holds with valid intervals and evidence safeguards satisfied: the evidence establishes an unacceptable outcome or rules out the minimum useful benefit."
+  INCONCLUSIVE: "Neither Supported nor Negative, or a predefined reliability or label-sensitivity safeguard prevents a conclusion."
+  precedence: [UNTESTED_if_no_valid_run, INCONCLUSIVE_if_reliability_or_label_flip, criterion_rules]
+  note: "Failure to show non-inferiority is not proof of inferiority. An interval that crosses a cap does not establish excessive workload. Negative and inconclusive results both keep an optional feature OFF by default; offline development may continue."
+  wording:
+    UNTESTED: "No suitable confirmatory evaluation was run."
+    INCONCLUSIVE: "The evidence does not resolve all adoption criteria, or a predefined reliability safeguard applies. The feature stays OFF by default."
+    NEGATIVE_FOR_ADOPTION: "The evidence rules out the minimum useful benefit or establishes an unacceptable outcome. The feature stays OFF by default."
+    SUPPORTED: "All predefined criteria were met. The statement must include the dataset and the claim-level wording."
+
+# -----------------------------------------------------------------------------
+# 10. Confirmatory discipline
+# -----------------------------------------------------------------------------
+confirmatory:
+  runs_per_hypothesis_per_test_sample: 1
+  configs_declared_before_access: true
+  test_results_select_other_configs_on_same_sample: false
+  experimental_enablement: Declared candidates may run offline before support; enabled gates do not authorize default serving.
+  default_enablement: Requires component support and confirmation of the exact shipped configuration; changed configurations remain untested.
+  deterministic_reproduction: Regenerate reports from saved outputs; identical audit reruns without changes are not new confirmation or selection opportunities.
+  rerun_policy: "Any rerun after a change requires a new untouched test sample from the same distribution. If results from a held-out source informed development, it is no longer independent for claim level 1. A previously used test sample becomes development data."
+  exploratory_runs: "Allowed on development data only and always labeled exploratory."
+
+sensitivity_analyses:
+  - unresolved_labels_strict_vs_lenient
+  - assumed_prevalence_values
+  - per_slice_results
+  - evasion_transforms        # report only
+
+reporting:
+  forbidden_phrases: ["no evidence either way", "proves", "perfect"]
+  required_in_every_results_table: [dataset_version, claim_level, sample_size, interval, gate_file_tag, configuration_id, result_state]
+  run_ledger: [repository_identity, commit_sha, gate_file_sha256, artifact_hashes, test_sample_id, seeds, criterion_results, reliability_flags]
+
+# Offline enforcement is implemented; this draft is not study authorization.
+validation_contract:
+  implementation_status: implemented_guarded_score_evaluation
+  required_for_confirmatory:
+    - freeze.git_tag
+    - freeze.frozen_on
+    - labels.guide_commit
+    - labels.adjudication_rule
+    - data.policy_commit
+    - data.split_design
+    - data.split_manifest_sha256
+    - data.cluster_manifest_sha256
+    - data.held_out_source.available
+    - data.test_locked.sample_id
+    - gate0.max_testable_claim_level
+    - power.target_power
+    - power.report_sha256
+    - operating_point.assumed_prevalence
+    - comparator.eligible_candidates
+    - comparator.selected
+    - statistics.seed
+    - gates.G-PRIMARY.criteria.C1_recall_floor.recall_floor
+    - gates.G-PRIMARY.criteria.C2_recall_noninferiority.delta
+    - gates.G-PRIMARY.criteria.C3_flagging_fpr_benefit.m
+    - gates.G-PRIMARY.criteria.C4_review_cap.review_cap
+  conditional_required:
+    - when: A candidate is enabled or referenced by an enabled gate.
+      require: Its config_sha256, model_manifest_sha256, and thresholds_sha256.
+    - when: A2_calibration.enabled is true.
+      require: m_calibration and ece_bin_edges strictly increasing and covering [0, 1].
+    - when: wrongful_rejection_cap.enabled is true.
+      require: max_upper_bound.
+    - when: A4_account_signals.enabled is true.
+      require: Real account histories, documented access, and an enabled routing candidate.
+    - when: data.split_design is held_out_source.
+      require: held_out_source.available is true, source_ids is nonempty, and claim level is 1.
+  ranges:
+    probabilities_and_caps: Finite numbers in [0, 1]; prevalence and target_power strictly between 0 and 1.
+    benefit_margins: m and m_calibration strictly between 0 and 1; delta in [0, 1].
+    counts: Positive integers; seed is a nonnegative integer.
+    hashes: Exactly 64 hexadecimal characters for SHA256, matching the referenced artifact.
+    enums: Status, split design, selected comparator, claim level, and adjudication status must use declared values.
+  reject_if:
+    - Status is not frozen or tag and artifact provenance cannot be verified.
+    - Applicable required fields are null, missing, malformed, or out of range.
+    - Enabled gates reference undeclared or disabled configurations.
+    - Comparator is outside the frozen eligible pool or was selected using test data.
+    - Test or held-out data was touched for tuning, planning, or selection.
+    - A confirmatory ML request uses claim level 3 or framework_only split design.
+    - Leakage groups cross splits or account features enter the rejection scorer.

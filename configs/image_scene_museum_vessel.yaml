@@ -1,0 +1,20 @@
+schema_version: 1
+minimum_vessel_gap: 0.0075
+descriptions:
+  vessel:
+    - A museum photograph of an antique baby feeding vessel with a narrow open pouring tip, made of glass or pottery.
+    - An archaeological drinking or feeding bottle, a hollow container with a narrow neck or spout.
+    - An old flattened glass nursing bottle lying on its side, with a narrow neck for drinking.
+    - An excavated rounded pottery vessel with a small spout, displayed by itself on a museum shelf.
+    - A museum photograph of a hollow vessel with an identifiable rim, neck, mouth, nozzle, or pouring spout.
+  sculpture:
+    - A museum photograph of a carved statue, cast statuette or sculpted animal displayed on a base.
+    - A three-dimensional figurine representing a person, animal or deity, with legs, a face, or a head sculpted in solid material.
+    - A sculpted figurative relief with carved bodies projecting from a background.
+    - A sculpted bust or statue rather than a hollow vessel, solid carved stone or cast bronze.
+  artwork:
+    - A flat print, drawing or painting of people or objects.
+    - A two-dimensional historical artwork seen from the front.
+  unrelated:
+    - A museum exhibit displaying an unrelated artifact, tool or fragment without the shape of a flask or pouring vessel.
+    - A photograph of an ordinary scene with people, furniture or buildings.

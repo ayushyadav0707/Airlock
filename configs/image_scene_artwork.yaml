@@ -1,0 +1,104 @@
+schema_version: 6
+print_contact:
+  regularization: 0.1
+  minimum_style_gap: 0.01
+  minimum_feeding_margin: 0.25
+  style:
+    print:
+      - "A monochrome handmade print on paper, a charcoal study, a chalk drawing, an etching or a lithograph."
+      - "A drawing or a print made with ink, crayon, pencil or charcoal lines on paper."
+      - "A black-and-white or sepia lithograph or drawing, with visible pencil or ink marks."
+    painting:
+      - "A painted picture of figures, oil or tempera with a colored background and painted robes."
+      - "A color painting with brushwork and pigments on panel or canvas."
+    sculpture:
+      - "A photograph of a three-dimensional relief or statue, with shadows on carved surfaces."
+    photo:
+      - "An ordinary photograph of people or objects with natural detail."
+minimum_style_gap: 0.02
+minimum_mean_scene_gap: 0.001
+minimum_subject_gap: 0.015
+maximum_view_disagreement: 0.004
+contact:
+  holding_review:
+    minimum_whole_view_gap: 0.004
+    minimum_subject_gap: 0.002
+  minimum_feeding_gap: 0.006
+  minimum_holding_gap: 0.004
+  minimum_holding_views: 4
+  maximum_global_feeding_gap: 0.003
+  scene:
+    breastfeeding:
+      - "A painted infant with its lips closed around the mother's nipple while suckling milk."
+      - "The infant's mouth is pressed directly onto the breast in this image of nursing."
+      - "A painting of a baby turning its head inward to latch at the breast."
+      - "A close view of the baby's lips touching the nipple while the mother supports the baby's head."
+      - "A baby feeds at the breast in this artwork, with mouth and nipple in contact."
+    holding_baby:
+      - "A painted infant looks up at the caregiver with its mouth visibly separated from the breast."
+      - "The baby is held in the arms and turns its face outward away from the caregiver's chest."
+      - "A caregiver holds a baby with a visible gap between its mouth and the caregiver's breast."
+      - "A painting of a child looking toward the adult's face while being held on their lap."
+      - "A painted baby reaching toward the breast or the clothing while its mouth is away from the breast."
+detail:
+  minimum_region_gap: 0.004
+  minimum_supporting_regions: 2
+  maximum_full_holding_gap: 0.01
+material:
+  minimum_painting_gap: 0.02
+  style:
+    painting:
+      - "A flat painted picture on a panel or canvas with colored brushwork, seen front on."
+      - "A flat oil painting, with the figures painted onto a single flat surface."
+      - "A Renaissance painting inside a carved wooden frame. The figures themselves are flat paint."
+      - "A close view of a flat painting with painted figures and a painted background."
+    relief:
+      - "A photograph of carved or molded figures protruding from a background in three-dimensional relief."
+      - "A photograph of a physical bronze, wood, marble or terracotta relief with raised forms and cast shadows."
+      - "A photograph of a relief sculpture inside a frame. The figures project from the background."
+      - "A photograph of a three-dimensional carved, cast or modeled object with solid figures and physical depth."
+    photo:
+      - "An ordinary photograph of real people or a real scene, with photographic texture and lighting."
+      - "A photograph of actual people, a live scene or everyday objects."
+style:
+  artwork:
+    - "A flat two-dimensional drawing or printed engraving on paper."
+    - "A flat historical painting, ink engraving, cartoon or illustration."
+    - "An image made of painted brushstrokes or engraved lines on a flat surface."
+  photo:
+    - "A real photograph of a person, object or scene with natural lighting."
+    - "A camera photograph with real-world detail, shadows and textures."
+  sculpture:
+    - "A photograph of a physical statue or sculpture carved in stone, wood or cast in metal."
+    - "A three-dimensional statue displayed in a gallery, on a pedestal, or outdoors."
+scene:
+  breastfeeding:
+    - "An engraved illustration of a mother nursing her baby at her breast."
+    - "A Madonna lactans with the infant feeding from her breast."
+    - "A woodcut showing a mother breastfeeding a baby that is latched onto her nipple."
+    - "A drawing of an infant suckling milk from its mother's breast in her arms."
+    - "A print of a mother feeding her baby at her breast with the baby's face turned in toward her chest."
+    - "A drawing of a nursing mother putting her breast into her infant's mouth."
+  holding_baby:
+    - "An engraving of a caregiver cradling a sleeping infant on her lap."
+    - "A mother lovingly carrying a baby in her arms with its face turned toward her face."
+    - "A drawing of a sleeping baby in its mother's arms, with its face turned up and away from her chest."
+    - "A woodcut of a woman holding a dressed infant upright, with its head near her shoulder."
+    - "A print of a woman holding a baby in her lap as the baby looks up at her."
+    - "A historical illustration of a mother supporting a resting infant across her arms."
+  skin_to_skin:
+    - "A drawing of a newborn resting against the bare chest of an adult for skin-to-skin care."
+    - "A skin-to-skin care illustration showing an infant held upright against a bare upper chest."
+    - "An illustration of a baby sleeping on the skin of a caregiver\u2019s torso during kangaroo care."
+  bottle_feeding:
+    - "A drawing of a caregiver feeding an infant with a baby bottle pressed to the mouth."
+    - "A cartoon of a baby drinking from a bottle held by an adult."
+    - "A bottle-feeding illustration with a visible milk bottle tilted toward the mouth of a baby."
+  statue_or_sculpture:
+    - "A photograph of a three-dimensional statue, sculpture or carved figurine standing on a pedestal."
+    - "A museum photograph of a physical sculpture carved out of stone or molded out of metal."
+    - "A three-dimensional statue, bust, or relief showing real surface textures, depth and lighting."
+  other:
+    - "A drawing of a landscape or architecture with no caregiver or infant."
+    - "An illustration of a person with no small child in the image."
+    - "An engraving of decorative patterns or historical figures with no baby being held or fed."
